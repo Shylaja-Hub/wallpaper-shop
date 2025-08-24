@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(255, 170, 221);
+}
+h1{
+    color: rgb(0, 0, 16);
+    text-align: center;
+    font-size: 40;
+
+}
+.wall{
+    width: 200px;
+    height: 400px;
+    padding: 10px;
+}
+div{
+    display: flex;
+    justify-content: center; 
+}
+button{
+    background-color: blue;
+    padding: 10px 70px;
+    color: aliceblue;
+    border: none;
+    border-radius: 20px;
+    margin: 5px 20px;
+}
+.btn{
+    margin-left: 20px 
+    display: flex;
+    justify-content: center;
+}
+button:hover{
+    background-color: black;
+    transform: scale(1.1);
+}
